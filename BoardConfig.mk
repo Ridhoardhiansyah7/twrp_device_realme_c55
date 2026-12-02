@@ -102,9 +102,6 @@ BOARD_RAMDISK_USE_LZ4 := true
 TARGET_RECOVERY_PIXEL_FORMAT := BGRA_8888
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery/root/system/etc/recovery.fstab
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
-TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
-TW_DEFAULT_BRIGHTNESS := 500
-TW_MAX_BRIGHTNESS := 2048
 
 # Crypto-FBE:V2 Decryption
 TW_INCLUDE_CRYPTO := true

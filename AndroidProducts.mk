@@ -16,8 +16,10 @@
 
 PRODUCT_MAKEFILES += \
     $(LOCAL_DIR)/twrp_RMX3710.mk \
-    $(LOCAL_DIR)/pbrp_RMX3710.mk
+    $(LOCAL_DIR)/pbrp_RMX3710.mk \
+    $(LOCAL_DIR)/ofox_RMX3710.mk
     
 COMMON_LUNCH_CHOICES += \
     twrp_RMX3710-user \
-    pbrp_RMX3710-user
+    pbrp_RMX3710-user \
+    ofox_RMX3710-user
