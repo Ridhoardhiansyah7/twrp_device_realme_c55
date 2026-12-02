@@ -33,6 +33,8 @@ TW_INCLUDE_FUSE_EXFAT := true
 TW_INCLUDE_NTFS_3G := true
 
 # Excludes
+TW_NO_NTFS := true
+TW_NO_EXFAT_FUSE := true
 TW_EXCLUDE_NANO := true
 TW_EXCLUDE_TZDATA := true
 TW_EXCLUDE_APEX := true
